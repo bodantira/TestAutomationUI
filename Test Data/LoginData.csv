@@ -1,0 +1,9 @@
+TestCaseID,Username,Password,ExpectedResult
+TC001,John Doe,ThisIsNotAPassword,Success
+TC002,John123,ThisIsNotAPassword,Fail
+TC003,John Doe,ThisIsNotAPassword12345,Fail
+TC004,John Doe123,ThisIsNotAPassword12345,Fail
+TC005,john doe,ThisIsNotAPassword,Fail
+TC006,John Doe,thisisnotapassword,Fail
+TC007,,ThisIsNotAPassword,Fail
+TC008,John Doe,,Fail
