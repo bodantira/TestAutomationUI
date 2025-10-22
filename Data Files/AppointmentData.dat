@@ -7,7 +7,7 @@
    <containsHeaders>true</containsHeaders>
    <csvSeperator>COMMA</csvSeperator>
    <dataFileGUID>0e5ed7f3-d1db-4128-92d7-d8cc65a2241f</dataFileGUID>
-   <dataSourceUrl>/Users/yudistira.sugandi/Documents/appointment.csv</dataSourceUrl>
+   <dataSourceUrl>/Users/yudistira.sugandi/Katalon Studio/TestAutomationUI/Test Data/appointment.csv</dataSourceUrl>
    <driver>CSV</driver>
    <isInternalPath>false</isInternalPath>
    <query></query>

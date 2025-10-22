@@ -1,0 +1,4 @@
+TestCaseID,Facility,comment,ExpectedResult
+TC001,Hongkong CURA Healthcare Center, Saya akan datang jam 15:00,Success
+TC002,Tokyo CURA Healthcare Center, Saya akan Lebih awal 15 menit,Success
+TC003,Tokyo CURA Healthcare Center,,Fail
